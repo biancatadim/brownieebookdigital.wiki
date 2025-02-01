@@ -1,10 +1,31 @@
-<!DOCTYPE html>
+`<!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Brownies Lucrativos</title>
-    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header, .cta {
+            background-color: #8B4513;
+            color: white;
+            padding: 20px;
+        }
+        .botao {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: #ff9800;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            border-radius: 5px;
+        }
+    </style>
 </head>
 <body>
     <header>
@@ -35,25 +56,5 @@
     </section>
 </body>
 </html>
+`
 
-/* styles.css */
-body {
-    font-family: Arial, sans-serif;
-    text-align: center;
-    background-color: #f9f9f9;
-    color: #333;
-}
-header, .cta {
-    background-color: #8B4513;
-    color: white;
-    padding: 20px;
-}
-.botao {
-    display: inline-block;
-    padding: 10px 20px;
-    background-color: #ff9800;
-    color: white;
-    text-decoration: none;
-    font-size: 18px;
-    border-radius: 5px;
-}
